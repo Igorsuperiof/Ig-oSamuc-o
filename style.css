@@ -1,0 +1,72 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+ 
+  header {
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+ 
+  .texto {
+    flex: 1;
+    padding: 20px;
+  }
+ 
+  .texto h2 {
+    color: purple;
+  }
+ 
+  .imagem {
+    flex: 2;
+    text-align: center;
+    
+  }
+ 
+  .imagem img {
+    max-width: 30%;
+    height: auto;
+    
+  }
+ 
+  #CompraBotão {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+ 
+  }
+ 
+  #SaibaMais {
+    margin-top: 15px;
+    margin-left: 14px;
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+ 
+  }
+ 
+  footer {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+  }
+ 
+ 
+  @media (max-width: 600px) {
+    .container {
+      flex-direction: column;
+    }
+  }
+ 
